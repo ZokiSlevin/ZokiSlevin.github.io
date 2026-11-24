@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="820" viewBox="0 0 1280 820" role="img" aria-labelledby="t d">
+<title id="t">Audatex Hrvatska — stilizirani prikaz</title><desc id="d">Ilustrativna web prezentacija automobilske tehnologije, procesa i poslovnih rješenja.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b2f"/><stop offset=".6" stop-color="#09233f"/><stop offset="1" stop-color="#144d5f"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#2fcee0" stop-opacity=".29"/><stop offset="1" stop-color="#2fcee0" stop-opacity="0"/></radialGradient>
+ <linearGradient id="auto" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#55dce3"/><stop offset="1" stop-color="#5b7ded"/></linearGradient>
+ <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="#a1e7ff" stroke-opacity=".09"/></pattern>
+</defs>
+<rect width="1280" height="820" fill="url(#bg)"/><rect width="1280" height="820" fill="url(#grid)"/><circle cx="937" cy="421" r="470" fill="url(#light)"/>
+<path d="M0 96h1280" stroke="#4c90a5" stroke-opacity=".25"/><rect x="0" y="0" width="1280" height="96" fill="#101b2d" opacity=".9"/>
+<g font-family="Arial,sans-serif" fill="#f1f6fd"><text x="60" y="61" font-size="31" font-weight="bold" letter-spacing=".5">AUDATEX</text><text x="226" y="59" font-size="12" letter-spacing="2" fill="#7bd7e1">HRVATSKA</text><text x="720" y="59" font-size="14">Rješenja</text><text x="836" y="59" font-size="14">Za koga</text><text x="957" y="59" font-size="14">Podrška</text><rect x="1088" y="25" width="137" height="44" rx="22" fill="#54d5dc"/><text x="1116" y="54" font-size="14" font-weight="bold" fill="#0d2030">Kontakt ↗</text></g>
+<rect x="64" y="159" width="250" height="30" rx="15" stroke="#4da8bd" fill="#174057"/><circle cx="83" cy="174" r="5" fill="#62e1d5"/><text x="99" y="179" font-family="Arial,sans-serif" font-size="12" fill="#d5f5f6" letter-spacing="1">DIGITALNA RJEŠENJA</text>
+<g fill="#fff" font-family="Arial,sans-serif" font-weight="bold"><text x="63" y="282" font-size="64">Procjena šteta</text><text x="63" y="363" font-size="64">na vozilima.</text><text x="63" y="444" font-size="61" fill="#59d5df">Jasniji proces.</text></g>
+<text x="68" y="504" font-family="Arial,sans-serif" font-size="18" fill="#adbecb">Povezana rješenja za osiguratelje, servise</text><text x="68" y="531" font-family="Arial,sans-serif" font-size="18" fill="#adbecb">i poslovne partnere.</text>
+<rect x="65" y="583" width="214" height="55" rx="27" fill="#4ed5dc"/><text x="90" y="618" font-family="Arial,sans-serif" font-weight="bold" font-size="16" fill="#09243a">Istraži rješenja ↗</text>
+<g transform="translate(615 147)">
+ <rect x="32" y="79" width="570" height="396" rx="25" fill="#142c43" stroke="#437993" stroke-width="2"/>
+ <rect x="63" y="113" width="508" height="323" rx="12" fill="#0c2137" stroke="#2d596f"/>
+ <g opacity=".32" fill="none" stroke="#3dd9e0"><circle cx="318" cy="263" r="150"/><circle cx="318" cy="263" r="109"/><circle cx="318" cy="263" r="68"/></g>
+ <g fill="none" stroke="url(#auto)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M126 309l31-78q8-18 24-24l101-36q28-9 60-2l107 32q16 5 25 20l45 87v49H126z" stroke-width="5"/>
+  <path d="M194 224l94-36q29-8 49-3l93 26 31 63H163z" stroke-width="4"/>
+  <path d="M166 274h295m-296 0-32 46m328-46 41 50" stroke-width="2" opacity=".7"/>
+  <circle cx="208" cy="356" r="38" stroke-width="7"/><circle cx="438" cy="356" r="38" stroke-width="7"/><circle cx="208" cy="356" r="18" stroke-width="2"/><circle cx="438" cy="356" r="18" stroke-width="2"/>
+  <path d="M298 189l18 83m28-86-16 88M126 314h52m282 0h55" stroke-width="2" opacity=".7"/>
+ </g>
+ <g font-family="Arial,sans-serif" font-size="13"><rect x="-9" y="9" width="215" height="57" rx="10" fill="#153c52" stroke="#358ba4"/><circle cx="19" cy="37" r="10" fill="#63e8cf"/><path d="M14 37l4 4 7-8" stroke="#0b3b3b" fill="none" stroke-width="3"/><text x="40" y="42" fill="#e9f7ff">Identifikacija vozila</text>
+ <rect x="408" y="0" width="195" height="57" rx="10" fill="#153c52" stroke="#358ba4"/><circle cx="437" cy="28" r="10" fill="#63e8cf"/><path d="M432 28l4 4 7-8" stroke="#0b3b3b" fill="none" stroke-width="3"/><text x="459" y="33" fill="#e9f7ff">Dokumentacija</text>
+ <rect x="-5" y="470" width="194" height="57" rx="10" fill="#153c52" stroke="#358ba4"/><circle cx="24" cy="498" r="10" fill="#63e8cf"/><path d="M19 498l4 4 7-8" stroke="#0b3b3b" fill="none" stroke-width="3"/><text x="46" y="503" fill="#e9f7ff">Kalkulacija</text>
+ <rect x="407" y="482" width="195" height="57" rx="10" fill="#153c52" stroke="#358ba4"/><circle cx="435" cy="510" r="10" fill="#63e8cf"/><path d="M430 510l4 4 7-8" stroke="#0b3b3b" fill="none" stroke-width="3"/><text x="457" y="515" fill="#e9f7ff">Razmjena podataka</text></g>
+</g>
+<path d="M66 725H1218" stroke="#4c90a5" stroke-opacity=".3"/><text x="65" y="761" font-family="Arial,sans-serif" font-size="12" fill="#94bdce" letter-spacing="2">AUDATEX / SOLERA / HRVATSKA</text>
+</svg>

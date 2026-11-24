@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="820" viewBox="0 0 1280 820" role="img" aria-labelledby="t d">
+<title id="t">Mobile Ekspert — stilizirani prikaz</title><desc id="d">Ilustrativna poslovna web stranica s tehničkim motivima i prikazom automobila.</desc>
+<defs><linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c141d"/><stop offset=".6" stop-color="#0d2428"/><stop offset="1" stop-color="#1c4344"/></linearGradient><radialGradient id="light"><stop stop-color="#5fd6b7" stop-opacity=".25"/><stop offset="1" stop-color="#5fd6b7" stop-opacity="0"/></radialGradient><linearGradient id="car" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c7eddf"/><stop offset="1" stop-color="#56ad9d"/></linearGradient><pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#85d4c2" opacity=".16"/></pattern></defs>
+<rect width="1280" height="820" fill="url(#base)"/><rect width="1280" height="820" fill="url(#dots)"/><circle cx="978" cy="371" r="450" fill="url(#light)"/>
+<path d="M0 98h1280" stroke="#91ceb6" opacity=".16"/><rect width="1280" height="98" fill="#101923" opacity=".92"/>
+<g font-family="Arial,sans-serif"><rect x="65" y="34" width="34" height="34" rx="8" fill="#92e5c6"/><text x="74" y="58" font-size="23" font-weight="bold" fill="#11231c">M</text><text x="113" y="54" font-size="20" font-weight="bold" fill="#f3f7f7">mobile ekspert</text><text x="738" y="59" font-size="14" fill="#d9e5e0">Usluge</text><text x="854" y="59" font-size="14" fill="#d9e5e0">O nama</text><text x="954" y="59" font-size="14" fill="#d9e5e0">Novosti</text><rect x="1070" y="28" width="151" height="42" rx="21" fill="#92e5c6"/><text x="1095" y="55" font-size="14" fill="#152b24" font-weight="bold">Pošaljite upit ↗</text></g>
+<text x="69" y="185" font-family="Arial,sans-serif" font-size="13" fill="#87dcbe" letter-spacing="3">PROCJENE · TEHNOLOGIJA · PODRŠKA</text>
+<g font-family="Arial,sans-serif" font-weight="bold"><text x="64" y="290" fill="#edf5f1" font-size="68">Eksperti za sve</text><text x="64" y="371" fill="#9cdeb9" font-size="69">što se kreće.</text></g>
+<text x="67" y="432" fill="#b3c9c7" font-family="Arial,sans-serif" font-size="20">Stručnost, iskustvo i digitalna rješenja</text><text x="67" y="464" fill="#b3c9c7" font-family="Arial,sans-serif" font-size="20">za složene situacije.</text>
+<rect x="66" y="513" width="215" height="56" rx="28" fill="#9be6cb"/><text x="92" y="548" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#122c25">Otkrijte usluge ↗</text>
+<g transform="translate(576 209)">
+ <path d="M29 303Q123 224 227 209L349 125Q382 107 432 116L551 151Q598 165 621 210l36 95v49H18v-35z" fill="#244841" opacity=".5"/>
+ <path d="M32 305Q114 247 224 226l127-82q48-25 93-8l122 34q39 10 60 55l34 80v45H20v-29z" fill="none" stroke="url(#car)" stroke-width="7" stroke-linejoin="round"/>
+ <path d="M257 226l109-66q34-20 73-8l109 31 36 69H227z" fill="#73bea8" opacity=".16" stroke="#abdccc" stroke-width="3"/>
+ <path d="M348 170l-12 80m96-96-3 97m-204 2h355" stroke="#9edcca" stroke-width="3" fill="none"/>
+ <path d="M50 301h128m383 0h84M24 349h633" stroke="#a8e3ce" stroke-width="3" opacity=".55"/>
+ <g fill="#10241f" stroke="#8bd9c5" stroke-width="8"><circle cx="174" cy="353" r="50"/><circle cx="530" cy="353" r="50"/></g>
+ <circle cx="174" cy="353" r="24" fill="none" stroke="#5db69f" stroke-width="3"/><circle cx="530" cy="353" r="24" fill="none" stroke="#5db69f" stroke-width="3"/>
+ <path d="M81 312q36-55 83-61m441 62-27-54" stroke="#b9f5e5" stroke-width="4" fill="none" opacity=".75"/>
+ <g fill="none" stroke="#7acaad" stroke-opacity=".2"><circle cx="349" cy="279" r="202"/><circle cx="349" cy="279" r="266"/><path d="M349-25v600M-20 279h740"/></g>
+</g>
+<g font-family="Arial,sans-serif" font-size="12"><rect x="65" y="656" width="335" height="88" rx="12" fill="#12302f" stroke="#2e5e51"/><text x="88" y="688" fill="#78d8bd" letter-spacing="1">01 / PROCJENE</text><text x="88" y="714" fill="#e6f4ef" font-size="17">Vrijednosti i štete vozila</text><rect x="418" y="656" width="335" height="88" rx="12" fill="#12302f" stroke="#2e5e51"/><text x="442" y="688" fill="#78d8bd" letter-spacing="1">02 / TEHNOLOGIJA</text><text x="442" y="714" fill="#e6f4ef" font-size="17">Digitalni alati i rješenja</text><rect x="771" y="656" width="433" height="88" rx="12" fill="#12302f" stroke="#2e5e51"/><text x="795" y="688" fill="#78d8bd" letter-spacing="1">03 / PODRŠKA</text><text x="795" y="714" fill="#e6f4ef" font-size="17">Znanje, edukacija i savjetovanje</text></g>
+</svg>

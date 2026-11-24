@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="820" viewBox="0 0 1280 820" role="img" aria-labelledby="t d">
+<title id="t">Mamoma Interijeri — stilizirani prikaz</title><desc id="d">Ilustrativna naslovnica s elegantnom tipografijom i arhitektonskim prikazom interijera.</desc>
+<defs>
+ <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5f0e9"/><stop offset="1" stop-color="#e5d8c7"/></linearGradient>
+ <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c8b5a0"/><stop offset="1" stop-color="#9c8b78"/></linearGradient>
+ <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9a7155"/><stop offset=".5" stop-color="#bb9776"/><stop offset="1" stop-color="#99765a"/></linearGradient>
+ <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ccbda8"/><stop offset="1" stop-color="#e1cfb6"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="20"/></filter>
+ <clipPath id="photo"><rect x="660" y="143" width="570" height="612" rx="2"/></clipPath>
+</defs>
+<rect width="1280" height="820" fill="url(#base)"/>
+<path d="M0 0h1280v95H0z" fill="#fbfaf5" opacity=".72"/><path d="M60 97h1160" stroke="#ad9a88" opacity=".28"/>
+<g font-family="Arial, sans-serif" fill="#302a23"><text x="63" y="58" font-size="33" font-weight="bold" letter-spacing="2">MAMOMA</text><text x="282" y="54" font-size="10" letter-spacing="2">INTERIJERI</text><text x="849" y="57" font-size="14">O nama</text><text x="948" y="57" font-size="14">Usluge</text><text x="1040" y="57" font-size="14">Galerija</text><rect x="1126" y="27" width="117" height="41" rx="21" fill="#4f5447"/><text x="1151" y="53" font-size="13" fill="#fff">Kontakt ↗</text></g>
+<g clip-path="url(#photo)">
+ <rect x="660" y="143" width="570" height="612" fill="url(#wall)"/><rect x="660" y="143" width="570" height="55" fill="#dfd6c7"/>
+ <rect x="660" y="640" width="570" height="130" fill="url(#floor)"/>
+ <path d="M660 640L1230 638" stroke="#e9d9bd" stroke-width="6"/><path d="M730 755l160-116M1020 755l-28-114M1174 755l-135-114" stroke="#ab957e" stroke-width="2" opacity=".45"/>
+ <rect x="732" y="204" width="180" height="415" rx="1" fill="#98846e"/><rect x="744" y="216" width="157" height="399" fill="#b09b82"/>
+ <rect x="757" y="233" width="132" height="172" fill="#ada08d"/><rect x="757" y="418" width="132" height="185" fill="#9d8c75"/>
+ <rect x="916" y="205" width="268" height="299" fill="#e6dfd1"/><rect x="929" y="218" width="241" height="274" fill="#cfc8b8"/>
+ <rect x="941" y="232" width="218" height="247" fill="#e2ddd0"/><path d="M1051 232v247" stroke="#b4ab9b" stroke-width="7"/>
+ <path d="M941 367h218" stroke="#b4ab9b" stroke-width="6"/>
+ <rect x="927" y="515" width="249" height="16" fill="#d1cbc0"/><rect x="931" y="531" width="246" height="106" fill="url(#wood)"/>
+ <path d="M1013 531v106m81-106v106" stroke="#82674f" stroke-width="2" opacity=".5"/><path d="M961 545h36m39 0h35m46 0h35" stroke="#c9ab88" stroke-width="3" opacity=".7"/>
+ <rect x="865" y="596" width="360" height="24" rx="2" fill="#d8caba"/><rect x="891" y="621" width="308" height="104" fill="#8d705b"/>
+ <rect x="876" y="587" width="343" height="13" fill="#e9decf"/>
+ <path d="M991 620v104m106-104v104" stroke="#b09277" stroke-width="3"/>
+ <ellipse cx="1092" cy="734" rx="184" ry="23" fill="#534230" opacity=".15" filter="url(#shadow)"/>
+ <path d="M1080 586v-59" stroke="#3a4038" stroke-width="8" stroke-linecap="round"/><ellipse cx="1081" cy="526" rx="38" ry="10" fill="#3a4038"/><path d="M1081 520c-16-18-18-42-4-58m5 56c14-20 31-29 42-30" fill="none" stroke="#6a8067" stroke-width="5"/>
+ <rect x="970" y="559" width="21" height="26" rx="3" fill="#d5d1c5"/><path d="M977 559v-35" stroke="#777e69" stroke-width="3"/><ellipse cx="971" cy="526" rx="20" ry="7" fill="#7b8868" transform="rotate(-27 971 526)"/><ellipse cx="987" cy="530" rx="18" ry="6" fill="#929d79" transform="rotate(35 987 530)"/>
+ <rect x="690" y="650" width="77" height="106" rx="10" fill="#3c423b" opacity=".8"/><path d="M700 648v-35c0-45 58-45 58 0v35" fill="none" stroke="#3c423b" stroke-width="13"/>
+</g>
+<rect x="660" y="143" width="570" height="612" fill="none" stroke="#f0ebe3" stroke-width="14"/>
+<g font-family="Georgia, 'Times New Roman', serif" fill="#343028"><text x="67" y="241" font-size="20" font-style="italic">Namještaj po mjeri i dizajn interijera</text><text x="62" y="332" font-size="63">Prostori</text><text x="62" y="403" font-size="63">oblikovani</text><text x="62" y="474" font-size="63" font-style="italic">za vaš život.</text></g>
+<text x="65" y="535" font-family="Arial, sans-serif" font-size="18" fill="#756c60">Elegantna rješenja. Promišljeni detalji.</text><text x="65" y="565" font-family="Arial, sans-serif" font-size="18" fill="#756c60">Interijeri koji imaju karakter.</text>
+<rect x="66" y="613" width="198" height="54" rx="27" fill="#485344"/><text x="103" y="647" fill="#fff" font-family="Arial,sans-serif" font-size="16">Pogledajte radove ↗</text>
+<path d="M65 731h530" stroke="#bfb1a0"/><text x="66" y="762" font-family="Arial,sans-serif" font-size="12" fill="#71685f" letter-spacing="2">DIZAJN  /  MJERA  /  DETALJ</text>
+</svg>
