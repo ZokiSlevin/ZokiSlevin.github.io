@@ -2,6 +2,7 @@
   'use strict';
   const root = document.documentElement;
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const english = root.lang.toLowerCase().startsWith('en');
   const themeButton = document.querySelector('.theme-toggle');
   const menuButton = document.querySelector('.menu-toggle');
   const mobileMenu = document.querySelector('.mobile-nav');
@@ -15,8 +16,8 @@
   root.dataset.theme = preferredTheme;
   const updateThemeLabel = () => {
     if (!themeButton) return;
-    themeButton.setAttribute('aria-label', root.dataset.theme === 'light' ? 'Uključi tamnu temu' : 'Uključi svijetlu temu');
-    themeButton.title = root.dataset.theme === 'light' ? 'Tamna tema' : 'Svijetla tema';
+    themeButton.setAttribute('aria-label', root.dataset.theme === 'light' ? (english ? 'Switch to dark mode' : 'Uključi tamnu temu') : (english ? 'Switch to light mode' : 'Uključi svijetlu temu'));
+    themeButton.title = root.dataset.theme === 'light' ? (english ? 'Dark mode' : 'Tamna tema') : (english ? 'Light mode' : 'Svijetla tema');
   };
   updateThemeLabel();
   themeButton?.addEventListener('click', () => {
@@ -29,7 +30,7 @@
   function closeMenu() {
     if (!menuButton || !mobileMenu) return;
     menuButton.setAttribute('aria-expanded', 'false');
-    menuButton.setAttribute('aria-label', 'Otvori izbornik');
+    menuButton.setAttribute('aria-label', english ? 'Open menu' : 'Otvori izbornik');
     mobileMenu.hidden = true;
   }
   menuButton?.addEventListener('click', () => {
@@ -38,11 +39,21 @@
     if (isOpen) { closeMenu(); return; }
     mobileMenu.hidden = false;
     menuButton.setAttribute('aria-expanded', 'true');
-    menuButton.setAttribute('aria-label', 'Zatvori izbornik');
+    menuButton.setAttribute('aria-label', english ? 'Close menu' : 'Zatvori izbornik');
   });
   mobileMenu?.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
   document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
   window.addEventListener('resize', () => { if (window.innerWidth > 860) closeMenu(); }, { passive: true });
+
+  // Language links also work without JavaScript. With JS, preserve the active section.
+  document.querySelectorAll('.language-switch a').forEach(link => {
+    link.addEventListener('click', () => {
+      if (!location.hash) return;
+      const target = new URL(link.getAttribute('href'), location.href);
+      target.hash = location.hash;
+      link.href = target.href;
+    });
+  });
 
   // Project filters.
   const filters = Array.from(document.querySelectorAll('.filter'));
